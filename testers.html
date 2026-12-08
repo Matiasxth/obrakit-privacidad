@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prueba ObraKit antes que nadie</title>
+<meta name="description" content="Ayuda a probar ObraKit, la app gratis de calculadoras de obra y bitácora con fotos. Únete en 3 pasos.">
+<style>
+  :root { color-scheme: light dark; --acento: #c24a00; --fondo-paso: #fff3eb; }
+  @media (prefers-color-scheme: dark) { :root { --acento: #ff9e5e; --fondo-paso: #2a1d14; } }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+         max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin-bottom: .3rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; color: var(--acento); }
+  .bajada { font-size: 1.1rem; opacity: .85; margin-top: 0; }
+  ol.pasos { list-style: none; padding: 0; counter-reset: paso; }
+  ol.pasos > li { counter-increment: paso; background: var(--fondo-paso); border-radius: 14px;
+                  padding: 1rem 1rem 1rem 3.6rem; margin: .9rem 0; position: relative; }
+  ol.pasos > li::before { content: counter(paso); position: absolute; left: 1rem; top: 1rem;
+                          width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--acento);
+                          color: #fff; font-weight: 700; display: grid; place-items: center; }
+  .boton { display: inline-block; background: var(--acento); color: #fff; text-decoration: none;
+           font-weight: 600; padding: .65rem 1.1rem; border-radius: 10px; margin-top: .5rem; }
+  @media (prefers-color-scheme: dark) { .boton { color: #1a1a1a; } }
+  .nota { font-size: .92rem; opacity: .8; }
+  li { margin: .3rem 0; }
+</style>
+</head>
+<body>
+
+<h1>Prueba ObraKit antes que nadie</h1>
+<p class="bajada">ObraKit es una app gratis para Android con calculadoras de obra y una bitácora con fotos.
+Antes de publicarla, Google exige que la prueben al menos 12 personas durante 14 días. ¿Me ayudas?</p>
+
+<h2>Qué tiene la app</h2>
+<ul>
+  <li>Pendiente de ducha con vista 3D y simulación de agua.</li>
+  <li>Hormigón, mortero, albañilería, cerámica y pintura: cuántos sacos, ladrillos, cajas o tinetas necesitas.</li>
+  <li>Bitácora de obra con fotos, GPS e informe en PDF.</li>
+  <li>Sin cuentas, sin publicidad y sin internet. Tus datos quedan en tu teléfono.</li>
+</ul>
+
+<h2>Cómo unirte (2 minutos)</h2>
+<ol class="pasos">
+  <li><strong>Únete al grupo de testers</strong> con la cuenta de Google de tu teléfono Android.
+    <br><a class="boton" href="https://groups.google.com/g/obrakit-testers">Unirme al grupo</a>
+    <br><span class="nota">Toca «Unirse al grupo». No recibirás correos masivos.</span></li>
+  <li><strong>Acepta ser tester</strong> en Google Play.
+    <br><a class="boton" href="https://play.google.com/apps/testing/cl.obrakit.app">Convertirme en tester</a>
+    <br><span class="nota">Toca «Convertirse en tester». Si dice que la página no existe, espera unos minutos después del paso 1.</span></li>
+  <li><strong>Instala ObraKit</strong> desde Google Play.
+    <br><a class="boton" href="https://play.google.com/store/apps/details?id=cl.obrakit.app">Instalar ObraKit</a></li>
+</ol>
+
+<h2>Lo único importante</h2>
+<ul>
+  <li><strong>No salgas de la prueba ni desinstales la app durante 14 días.</strong> Si sales, tu cuenta deja de contar.</li>
+  <li>Ábrela de vez en cuando y prueba una calculadora o crea un registro en la bitácora. Google revisa que la app se use de verdad.</li>
+  <li>Si algo falla o tienes una idea, escríbeme a <a href="mailto:macak@darkingnexus.cl">macak@darkingnexus.cl</a> o deja tu comentario en la ficha de Play.</li>
+</ul>
+
+<p class="nota">Necesitas un teléfono Android y una cuenta de Google (Gmail).
+La app no recopila datos: <a href="./">política de privacidad</a>.</p>
+
+<p><strong>¡Gracias por ayudar!</strong></p>
+
+</body>
+</html>
